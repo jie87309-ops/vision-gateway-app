@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/floating_bg"
+    android:padding="8dp"
+    android:gravity="center">
+
+    <ImageView
+        android:id="@+id/ivStatus"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_status_circle"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvModel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="模型: minicpm-v4.6"
+        android:textSize="10sp"
+        android:textColor="@color/black"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvMemory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="内存: 4.2GB/6.0GB"
+        android:textSize="9sp"
+        android:textColor="@color/gray"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tvOllama"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ollama: 就绪"
+        android:textSize="9sp"
+        android:textColor="@color/gray"
+        android:visibility="gone" />
+</LinearLayout>
