@@ -93,7 +93,6 @@ class MainActivity : AppCompatActivity() {
 
     private fun memFree(): String {
         return try {
-            val mi = android.os.Process
             val out = java.io.File("/proc/meminfo").readText().lineSequence().firstOrNull { it.startsWith("MemAvailable") }
             val kb = out?.split(Regex("\\s+"))?.getOrNull(1)?.toLong() ?: 0L
             "${kb / 1024 / 1024}GB"
