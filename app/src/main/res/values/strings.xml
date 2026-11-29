@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">视觉网关</string>
+    <string name="current_model">当前模型: %1$s</string>
+    <string name="ollama_state">Ollama: %1$s</string>
+    <string name="mem_free">可用内存: %1$s</string>
+    <string name="state_ready">状态: 就绪</string>
+    <string name="state_offline">状态: 离线</string>
+    <string name="testing">识别测试中…</string>
+    <string name="f_model">模型: %1$s</string>
+    <string name="f_ollama">Ollama: %1$s</string>
+    <string name="f_mem">内存: %1$s</string>
 </resources>

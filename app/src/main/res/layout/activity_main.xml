@@ -3,47 +3,28 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp"
-    android:background="@color/white">
+    android:padding="16dp">
 
-    <LinearLayout
-        android:layout_width="match_parent"
+    <TextView
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="16dp"
-        android:background="@color/primary"
-        android:layout_marginBottom="16dp">
-
-        <TextView
-            android:id="@+id/tvTitle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="视觉网关管理"
-            android:textSize="24sp"
-            android:textColor="@color/white"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/tvStatus"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="状态: 检查中..."
-            android:textSize="14sp"
-            android:textColor="@color/white"
-            android:layout_marginTop="4dp" />
-    </LinearLayout>
+        android:text="@string/app_name"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:padding="16dp"
-        android:gravity="center_vertical">
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="#F5F5F5">
 
         <ImageView
             android:id="@+id/ivStatus"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
             android:src="@drawable/ic_status_circle"
             android:layout_marginEnd="12dp" />
 
@@ -54,118 +35,89 @@
             android:orientation="vertical">
 
             <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/state_ready"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
                 android:id="@+id/tvModel"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="当前模型: minicpm-v4.6"
-                android:textSize="16sp"
-                android:textColor="@color/black" />
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
 
             <TextView
                 android:id="@+id/tvOllama"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Ollama: 检查中..."
-                android:textSize="14sp"
-                android:textColor="@color/gray"
-                android:layout_marginTop="4dp" />
+                android:textSize="13sp"
+                android:layout_marginTop="2dp" />
 
             <TextView
                 android:id="@+id/tvMemory"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="内存: 检查中..."
-                android:textSize="14sp"
-                android:textColor="@color/gray"
-                android:layout_marginTop="4dp" />
+                android:textSize="13sp"
+                android:layout_marginTop="2dp" />
         </LinearLayout>
-
-        <ImageView
-            android:id="@+id/ivStatus"
-            android:layout_width="16dp"
-            android:layout_height="16dp"
-            android:src="@drawable/ic_status_circle"
-            android:layout_marginStart="12dp" />
     </LinearLayout>
-
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="1dp"
-        android:background="@color/gray"
-        android:layout_marginVertical="16dp" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:padding="16dp"
-        android:background="#F5F5F5"
-        android:layout_marginBottom="16dp">
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
 
-        <TextView
-            android:layout_width="wrap_content"
+        <Button
+            android:id="@+id/btnSwitch"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:text="操作控制"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="@color/black"
-            android:layout_marginBottom="12dp" />
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="切换模型" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
+        <Button
+            android:id="@+id/btnWarm"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginBottom="8dp">
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="预热模型" />
+    </LinearLayout>
 
-            <Button
-                android:id="@+id/btnSwitch"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="切换模型"
-                android:layout_marginEnd="8dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
 
-            <Button
-                android:id="@+id/btnWarm"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="预热模型"
-                android:layout_marginStart="8dp" />
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
+        <Button
+            android:id="@+id/btnTest"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginBottom="8dp">
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="测试识别" />
 
-            <Button
-                android:id="@+id/btnTest"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="测试识别"
-                android:layout_marginEnd="8dp" />
-
-            <Button
-                android:id="@+id/btnFloating"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="开启悬浮窗"
-                android:layout_marginStart="8dp" />
-        </LinearLayout>
+        <Button
+            android:id="@+id/btnFloating"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="悬浮窗" />
     </LinearLayout>
 
     <TextView
         android:id="@+id/tvResult"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="识别结果将显示在这里"
-        android:textSize="14sp"
-        android:textColor="@color/gray"
-        android:padding="16dp"
+        android:layout_marginTop="12dp"
         android:background="#F5F5F5"
-        android:layout_marginTop="16dp" />
+        android:padding="12dp"
+        android:textSize="12sp"
+        android:text="结果" />
 </LinearLayout>
